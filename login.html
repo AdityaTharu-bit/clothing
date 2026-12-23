@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Account | Threadline</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">WELCOME TO THREADLINE — YOUR EVERYDAY STYLE STARTS HERE</div>
+  <header class="site-header"><a class="logo" href="index.html">Threadline<span>.</span></a><nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="about.html">Our Story</a><a href="contact.html">Contact</a></nav><div class="header-actions"><a class="header-link cart-link" href="cart.html">Bag <span class="cart-count" data-cart-count>0</span></a><a class="header-link account-link" href="login.html" data-account-link>Login <span>↗</span></a></div></header>
+  <main class="account-page">
+    <section class="account-intro"><p class="eyebrow">YOUR THREADLINE ACCOUNT</p><h1>Good to have<br><em>you here.</em></h1><p>Sign in to continue shopping, save your Cart and move towards checkout.</p><div class="account-note">Customer accounts on this sample site are a browser-only demonstration. Do not use a real password.</div></section>
+    <section class="account-panels">
+      <form class="account-form" id="login-form">
+        <p class="eyebrow">WELCOME BACK</p><h2>Sign in</h2>
+        <div class="form-row"><label for="login-email">Email address</label><input id="login-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required></div>
+        <div class="form-row"><label for="login-password">Password</label><input id="login-password" name="password" type="password" placeholder="Enter any demo password" autocomplete="current-password" required minlength="4"></div>
+        <button class="btn btn-dark btn-wide" type="submit">Sign in <span>→</span></button>
+        <p class="form-note">Demo sign-in: any valid email and password (4+ characters) will work. No password is sent to a server or saved.</p>
+      </form>
+      <form class="account-form account-form-soft" id="register-form">
+        <p class="eyebrow">NEW TO THREADLINE?</p><h2>Create an account</h2>
+        <div class="form-row"><label for="register-name">Full name</label><input id="register-name" name="name" type="text" placeholder="Your name" autocomplete="name" required></div>
+        <div class="form-row"><label for="register-email">Email address</label><input id="register-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required></div>
+        <div class="form-row"><label for="register-password">Choose a password</label><input id="register-password" name="password" type="password" placeholder="At least 4 characters" autocomplete="new-password" minlength="4" required></div>
+        <button class="btn btn-dark btn-wide" type="submit">Create account <span>→</span></button>
+        <p class="form-note">This demo saves only your name and email in this browser. Passwords are not stored.</p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="logo logo-light" href="index.html">Threadline<span>.</span></a><p>Clothes for wherever the day takes you.</p><div class="footer-links"><a href="shop.html">Shop</a><a href="about.html">Our story</a><a href="contact.html">Contact</a></div><small>© 2026 Threadline Studio. Demo store for learning purposes.</small></footer>
+  <script src="store.js" defer></script>
+</body></html>
